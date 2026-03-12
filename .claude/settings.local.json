@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create vite@latest . -- --template react)",
+      "Bash(npm init -y)",
+      "Bash(npm install react react-dom)",
+      "Bash(npm install -D vite @vitejs/plugin-react)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
